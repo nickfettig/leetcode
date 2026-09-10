@@ -1,4 +1,9 @@
-/* snippets of code I don't want to forget */
+/*
+snippets of code I don't want to forget 
+
+Aimed toward leetcode solutions.
+Purely made by me, no claude.
+*/
 
 
 // Print a LinkedList
